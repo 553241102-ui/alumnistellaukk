@@ -1,0 +1,226 @@
+/* Reset dan Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ffdde1 0%, #ee9ca7 100%);
+    color: #444;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container Utama */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header Styles */
+h2 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 6px rgba(255, 115, 155, 0.7);
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff92c2 0%, #ff5fa2 100%);
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+/* Link Styles */
+a {
+    display: inline-block;
+    text-align: center;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #ff8ac9 0%, #ff5fa2 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 120, 180, 0.3);
+    margin: 10px 5px;
+}
+
+a:hover {
+    background: linear-gradient(135deg, #ffb6dd 0%, #ff7cbf 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 120, 180, 0.4);
+}
+
+a:active {
+    transform: translateY(0);
+}
+
+/* Form Container */
+form {
+    background: #fff0f6;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(255, 140, 190, 0.4);
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    color: #aa3d7c;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Form Inputs */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 2px solid #ffc8dd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #fff7fb;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #ff77b7;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(255, 120, 180, 0.2);
+}
+
+/* Dropdown Arrow */
+select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Cpath fill='%23c71585' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    padding-right: 40px;
+}
+
+/* Buttons */
+button[type="submit"],
+input[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #ff66b3 0%, #ff3d9a 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 105, 165, 0.3);
+    margin-top: 10px;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #ff99ca 0%, #ff66b3 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 105, 165, 0.5);
+}
+
+/* Table Container */
+.table-wrapper {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(255, 145, 190, 0.4);
+    margin: 30px auto;
+}
+
+/* Table Header */
+thead {
+    background: linear-gradient(135deg, #ff79b0 0%, #ff4d9a 100%);
+}
+
+th {
+    padding: 20px 12px;
+    text-align: center;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    white-space: nowrap;
+}
+
+/* Table Body */
+td {
+    padding: 16px 12px;
+    text-align: center;
+    border-bottom: 1px solid #ffd6e8;
+    color: #6d2d55;
+    font-size: 0.9rem;
+}
+
+tbody tr:nth-child(even) {
+    background: #fff0f9;
+}
+
+tbody tr:hover {
+    background: #ffe3f3;
+    transform: scale(1.01);
+    box-shadow: 0 2px 8px rgba(255, 120, 170, 0.3);
+}
+
+/* Edit Button */
+td a[href*="edit"] {
+    background: linear-gradient(135deg, #cba0c8 0%, #af85b3 100%);
+}
+
+/* Delete Button */
+td a[onclick*="confirm"],
+td a[onclick*="Hapus"] {
+    background: linear-gradient(135deg, #ff4f78 0%, #e63960 100%);
+}
+
+/* Search Form */
+form[method="GET"] {
+    background: #fff0f8;
+    box-shadow: 0 5px 20px rgba(255, 105, 165, 0.3);
+}
+
+/* Success/Error Messages */
+p[style*="color:green"] {
+    background: #e6ffef;
+    border: 2px solid #b2f5cb;
+}
+
+p[style*="color:red"] {
+    background: #ffe1ea;
+    border: 2px solid #ffb3c7;
+}
+
+/* Back Button */
+a[href="index.php"] {
+    background: linear-gradient(135deg, #caa6d6 0%, #a788c7 100%);
+}
